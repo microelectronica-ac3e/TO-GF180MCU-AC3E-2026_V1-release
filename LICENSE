@@ -1,0 +1,21 @@
+Copyright (c) 2026 Christian Alexis Rojas Monrroy and Jorge Marin.
+All Rights Reserved.
+
+Developed with the support of the Department of Electronics of the Universidad Técnica
+Federico Santa María (UTFSM), Chile, and of the Pontificia Universidad Católica de
+Valparaíso (PUCV), Chile.
+
+This repository and the integrated-circuit layout released with it (the layout files
+attached to its releases, and their documentation) are research results of FONDECYT
+project 13250147.
+
+No license or other right is granted, by implication or otherwise, to use, copy, modify,
+merge, publish, distribute, sublicense, sell or manufacture them, in whole or in part,
+without the prior written permission of the copyright owners, except as needed by
+wafer.space and its foundry partners to manufacture the chip for the copyright owners.
+Access to this repository does not grant any such right.
+
+Third-party components included in the layout remain under their own licenses, listed in
+THIRD_PARTY_NOTICES.md; this notice covers only the project's own work.
+
+Contact: Christian Alexis Rojas Monrroy <christian.rojas@usm.cl>, Jorge Marín <jorge.marin@pucv.cl>

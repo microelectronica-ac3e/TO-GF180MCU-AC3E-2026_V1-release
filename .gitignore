@@ -1,0 +1,6 @@
+# Layouts are release assets, never files of the repository
+*.gds
+*.gds.gz
+*.oas
+*.oasis
+*.zip
