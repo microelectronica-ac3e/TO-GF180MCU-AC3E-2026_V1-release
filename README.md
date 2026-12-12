@@ -19,14 +19,19 @@ from the release page, or with `gh release download <tag> -R microelectronica-ac
 | Release | Asset | Layout (`chip_top.gds`, uncompressed) |
 |---|---|---|
 | `v1-sub1` | `chip_top.gds.gz`, 25 415 967 bytes, SHA-256 `bd40a9c4ee9334857bb9323ac47e4d6112ca3765c85f7ebd2718fe0c89fdea4e` | 149 078 442 bytes, SHA-256 `749bdb1657be24d9957a6e5fc5f46305663576834d1be8a1e13498f8c024fa57` |
+| `v1-sub2` | `chip_top.gds.gz`, 29 648 813 bytes, SHA-256 `b798764394b449b510764cc2a6f7a816be6c1f1d263573af0f203dd11528ab2e` | 174 250 358 bytes, SHA-256 `3fbd24d7a2d247065ec2c9832b214e7617a24ff7cafc3e641d24f346e36e854a` |
 
 Check a download: `sha256sum chip_top.gds.gz`, then `gunzip -k chip_top.gds.gz` and `sha256sum chip_top.gds`.
 
 ## Checks passed before the submission
 
-wafer.space's precheck (`wafer-space/gf180mcu-precheck` at `2b68a0b`, slot `0p5x1`) on this layout, with the
-project's PDK (`2fdf40d`) and with the precheck's own (`90e033b`): density, zero-area polygons, antenna and KLayout DRC
-clear. Magic DRC reports 36 markers, which do not fail the precheck.
+wafer.space's precheck (`wafer-space/gf180mcu-precheck`, slot `0p5x1`) on each release's layout, before it was submitted:
+
+- `v1-sub2`: precheck `f4fd988` with its PDK (`1851992`): density, zero-area polygons, antenna and KLayout DRC clear.
+  Magic DRC reports 105 081 markers (105 051 of them the slot rules new in that PDK's Magic deck), which do not fail
+  the precheck.
+- `v1-sub1`: precheck `2b68a0b` with the project's PDK (`2fdf40d`) and with the precheck's own (`90e033b`): density,
+  zero-area polygons, antenna and KLayout DRC clear. Magic DRC reports 36 markers, which do not fail the precheck.
 
 ## License
 
